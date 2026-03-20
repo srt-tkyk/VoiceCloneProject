@@ -1,0 +1,23 @@
+# Training Configuration
+global:
+  device: "cuda" # or "cpu"
+  seed: 42
+  output_dir: "logs/train"
+
+data:
+  batch_size: 4
+  num_workers: 2
+  sample_rate: 32000
+  max_duration: 30.0
+
+model:
+  hidden_dim: 256
+  n_layers: 4
+  dropout: 0.1
+
+train:
+  learning_rate: 0.0001
+  epochs: 50
+  log_interval: 10
+  save_interval: 100
+  checkpoint_path: "checkpoints"

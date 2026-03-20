@@ -1,0 +1,68 @@
+# ==============================
+# User Data (local only / not committed)
+# ==============================
+
+# Raw recordings and transcripts
+data/raw/
+
+# Processed training data
+data/train/
+
+# Generated audio output
+data/generated_audio/
+data/history.json
+data/favorites.json
+
+# Julius segmentation input/output (user data)
+segmentation-kit/wav/
+segmentation-kit/lab/
+segmentation-kit/txt/
+segmentation-kit/*.log
+
+# Julius / MFA corpus directories
+corpus_dir/
+tokenized_dir/
+
+# ==============================
+# Model Artifacts (large files)
+# ==============================
+
+# Training checkpoints
+checkpoints/
+
+# Trained model output
+models/
+
+# Training logs
+logs/
+
+# ==============================
+# External Tools (clone separately)
+# ==============================
+
+# Julius dictation kit (2GB+)
+dictation-kit/
+
+# Julius segmentation kit (external repo, see README for setup)
+segmentation-kit/
+
+# ==============================
+# Experiment Output Audio (root)
+# ==============================
+*.wav
+
+# ==============================
+# Python
+# ==============================
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+.pytest_cache/
+
+# ==============================
+# Misc
+# ==============================
+.DS_Store
+*.log
